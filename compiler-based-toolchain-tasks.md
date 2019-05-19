@@ -5,4 +5,4 @@
 
 ### Instrumentation:
 * Code coverage tool: https://github.com/shijunjing/edk2/wiki/Clang-based-code-coverage-tool-enabling-on-edk2
-* Function context recovery, tack and transfer
+* Function context tack and transfer
