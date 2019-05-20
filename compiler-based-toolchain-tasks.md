@@ -7,5 +7,5 @@
 * Code coverage tool: https://github.com/shijunjing/edk2/wiki/Clang-based-code-coverage-tool-enabling-on-edk2
 * Function context tack and transfer
 
-### Build tool-chain:
+### Build toolchain:
 * https://github.com/shijunjing/edk2/wiki/Enable-clang-COFF-native-build-toolchain-in-edk2
