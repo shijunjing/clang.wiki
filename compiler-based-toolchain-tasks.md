@@ -1,5 +1,5 @@
 ### Static analysis:
-* Code clone detection: https://github.com/shijunjing/edk2/wiki/Uefi-aware-compiler-to-check-redundant-code
+* Code clone and redundant detection: https://github.com/shijunjing/edk2/wiki/Uefi-aware-compiler-to-check-redundant-code
 * Feature location / Feature scattering
 * Function context recovery
 
