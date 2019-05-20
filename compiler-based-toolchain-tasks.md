@@ -8,4 +8,4 @@
 * Function context tack and transfer
 
 ### Build toolchain:
-* https://github.com/shijunjing/edk2/wiki/Enable-clang-COFF-native-build-toolchain-in-edk2
+* Enable clang COFF native build toolchain in edk2: https://github.com/shijunjing/edk2/wiki/Enable-clang-COFF-native-build-toolchain-in-edk2
